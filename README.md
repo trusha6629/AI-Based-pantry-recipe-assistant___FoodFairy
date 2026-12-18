@@ -4,8 +4,6 @@
 
 </div>
 
----
-
 ## ✨ Features and Functionality
 
 - **AI-Powered Recipes**  
