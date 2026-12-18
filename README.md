@@ -2,8 +2,6 @@
 
 # 🍳 FoodFairy
 
-![image](https://github.com/user-attachments/assets/710c6ceb-9ed7-4900-84f5-07adfea43cfd)
-
 </div>
 
 ---
